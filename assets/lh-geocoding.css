@@ -1,0 +1,48 @@
+/**
+ * LH Geocoding — autocomplete dropdown styles
+ */
+
+.lh-geocoding-dropdown {
+	position: absolute;
+	z-index: 9999;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-top: none;
+	border-radius: 0 0 3px 3px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	min-width: 300px;
+	max-width: 480px;
+}
+
+.lh-geocoding-dropdown li {
+	padding: 8px 12px;
+	font-size: 13px;
+	line-height: 1.4;
+	border-bottom: 1px solid #f0f0f0;
+	cursor: pointer;
+}
+
+.lh-geocoding-dropdown li:last-child {
+	border-bottom: none;
+}
+
+.lh-geocoding-dropdown li.lh-geocoding-result:hover,
+.lh-geocoding-dropdown li.lh-geocoding-result.is-active {
+	background: #f0f6fc;
+	color: #0073aa;
+}
+
+.lh-geocoding-dropdown li.lh-geocoding-searching,
+.lh-geocoding-dropdown li.lh-geocoding-no-results,
+.lh-geocoding-dropdown li.lh-geocoding-error {
+	color: #757575;
+	cursor: default;
+	font-style: italic;
+}
+
+.lh-geocoding-dropdown li.lh-geocoding-error {
+	color: #d63638;
+}
